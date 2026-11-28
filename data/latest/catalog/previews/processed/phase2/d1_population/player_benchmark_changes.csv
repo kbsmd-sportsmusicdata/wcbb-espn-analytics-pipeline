@@ -6,16 +6,16 @@ api_season,player_id,team_id,fingerprint_total_per100_position_pctile_d1,functio
 2025,5178393,2815,,[],,[],,False
 2025,5240217,2086,71.22687439143135,"[""Creation / playmaking""]",71.22687439143135,"[""Creation / playmaking""]",0.0,False
 2025,5242091,315,2.433862433862434,"[""Defensive activity""]",2.433862433862434,"[""Defensive activity""]",0.0,False
-2025,5311737,2509,,[],,[],,False
-2025,5313771,2084,32.03505355404089,"[""Finishing"", ""Rebounding / second chance""]",32.03505355404089,"[""Finishing"", ""Rebounding / second chance""]",0.0,False
-2025,5315360,2193,15.628042843232716,"[""Defensive activity""]",15.628042843232716,"[""Defensive activity""]",0.0,False
+2025,5311739,2509,86.01398601398601,"[""Finishing"", ""Rebounding / second chance""]",86.01398601398601,"[""Finishing"", ""Rebounding / second chance""]",0.0,False
+2025,5313772,2084,13.968253968253968,"[""Creation / playmaking"", ""Rebounding / second chance""]",13.968253968253968,"[""Creation / playmaking"", ""Rebounding / second chance""]",0.0,False
+2025,5315361,2193,,[],,[],,False
 2026,5108883,2378,,[],,[],,False
 2026,5176881,44,,[],,[],,False
-2026,5239459,103,60.84905660377358,"[""Defensive activity""]",60.84905660377358,"[""Defensive activity""]",0.0,False
-2026,5241967,23,27.982233502538072,"[""Shooting / spacing""]",27.982233502538072,"[""Shooting / spacing""]",0.0,False
-2026,5312020,2344,46.51015228426396,"[""Shooting / spacing""]",46.51015228426396,"[""Shooting / spacing""]",0.0,False
-2026,5314909,2856,,[],,[],,False
-2026,5315812,2755,31.091370558375633,[],31.091370558375633,[],0.0,False
-2026,5458145,2856,,[],,[],,False
+2026,5239459,103,60.9375,"[""Defensive activity""]",60.9375,"[""Defensive activity""]",0.0,False
+2026,5241968,292,,[],,[],,False
+2026,5312021,2612,4.743833017077799,[],4.743833017077799,[],0.0,False
+2026,5314910,2541,41.04996837444655,"[""Rebounding / second chance""]",41.04996837444655,"[""Rebounding / second chance""]",0.0,False
+2026,5315813,2296,,[],,[],,False
+2026,5458146,2166,69.25996204933587,"[""Shooting / spacing""]",69.25996204933587,"[""Shooting / spacing""]",0.0,False
 2026,5461507,2439,,[],,[],,False
 2026,5475422,2504,,[],,[],,False
