@@ -1,0 +1,30 @@
+{
+  "api_season": 2026,
+  "retrieved_utc": "2026-11-28T22:48:21Z",
+  "sources": {
+    "team_data": {
+      "url": "https://espnanalytics.com/api/team-data?league=wcbb&season=2026",
+      "sha256": "cd7ba03be5bba29860b04140dbc04c21ecffdf762494d94497d8023a218acad4",
+      "bytes": 3516869
+    },
+    "fingerprint_data": {
+      "url": "https://espnanalytics.com/api/fingerprint-data?league=wcbb&season=2026",
+      "sha256": "da63982cdabb6f9a0a31b44e5049c8773b0f3daf54ec855cc0935705fc81e079",
+      "bytes": 16868194
+    }
+  },
+  "input_vintage": "Current ingestion response",
+  "reference_id": "2026_20261128T224821Z_cd7ba03be5bb",
+  "player_rows": 5644,
+  "skill_rows": 118524,
+  "fingerprint_coverage": 1.0,
+  "population": "Full ESPN WCBB provider player feed; not independently verified NCAA roster coverage",
+  "phase1_rule_sha256": {
+    "player_feature_rules_v1.json": "f0e476d313e43ebcbc4eb6a44a5732a0e50def93149f2ebb1c66368dea1d7719",
+    "skill_taxonomy_v1.csv": "4477033c89b9a93b38a1964f241269c53f4f14d72814d45b7ee274aee16d5084"
+  },
+  "file_sha256": {
+    "players.parquet": "906051d4e1d3a8b3d9aaabd21474bded278fc3fba4cb47c9f8c259f2e2dd4451",
+    "skills.parquet": "ef4e931dff948217f68dd45f54bfe99b59a0e9a714bda63dd1fc4fdb82eca46a"
+  }
+}
