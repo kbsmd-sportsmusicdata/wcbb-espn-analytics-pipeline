@@ -2,7 +2,7 @@
   "status": "PASS_WITH_REVIEW",
   "version": "phase2_v2_d1",
   "population": "ESPN WCBB Division I-competing teams matched to season-specific supplied SDV membership plus documented official exceptions; not independently certified NCAA roster completeness",
-  "source_run_id": "20261201T015920Z",
+  "source_run_id": "20261202T142614Z",
   "seasons": {
     "2025": {
       "provider_team_ids": 363,
@@ -20,19 +20,19 @@
       "functional_candidates": 2538
     },
     "2026": {
-      "provider_team_ids": 466,
+      "provider_team_ids": 467,
       "d1_team_ids": 363,
-      "excluded_team_ids": 103,
-      "provider_player_rows": 5660,
-      "d1_player_rows": 4592,
-      "excluded_player_rows": 1068,
-      "d1_skill_rows": 96432,
-      "d1_eligible_players": 2454,
+      "excluded_team_ids": 104,
+      "provider_player_rows": 5688,
+      "d1_player_rows": 4601,
+      "excluded_player_rows": 1087,
+      "d1_skill_rows": 96621,
+      "d1_eligible_players": 2502,
       "excluded_previously_eligible": 0,
-      "cohort_player_rows": 551,
-      "cohort_skill_rows": 11571,
+      "cohort_player_rows": 552,
+      "cohort_skill_rows": 11592,
       "d1_conferences": 32,
-      "functional_candidates": 1982
+      "functional_candidates": 2015
     }
   },
   "reference_matches_cohort": true,
@@ -49,7 +49,7 @@
   },
   "source_reference_ids": {
     "2025": "2025_20261124T012445Z_c25b2b149eb7",
-    "2026": "2026_20261201T015919Z_9fce8d9de5da"
+    "2026": "2026_20261202T142614Z_51b476666fcb"
   },
   "cautions": [
     "Membership based on supplied SDV and two official historical overrides; NCAA team IDs not provided. Unknown teams excluded, not labeled D2/D3. D1 affiliation is not NCAA championship eligibility.",
@@ -58,20 +58,20 @@
     "Source metrics may reflect games against non-D1 opponents; no game-level schedule adjustment."
   ],
   "output_sha256": {
-    "benchmark_population_comparison.csv": "2a77f3b9933645b7b6a56c2d5bcb109a61ceaf26e82f8f5453209b8bbd95baae",
-    "cohort_45/season=2025/player_peer_features.parquet": "23a4ea27d6d3127aaa5da6f0c56f4cb18659be890e35b5cc15c26dd9abd8c4c8",
-    "cohort_45/season=2025/player_skill_peer_features.parquet": "a3c78aebe5808a0ebabb038323c9c2a29924b7b2d86a9408b5c404c9ee5ed22c",
-    "cohort_45/season=2026/player_peer_features.parquet": "9dbae5beea804c26d98f710ef29696c49f34a814953566d85eea6f4f6afe519c",
-    "cohort_45/season=2026/player_skill_peer_features.parquet": "e424fd8d5a423bd74083d99f1f76ff283bf9613c75029ed5f042998a3c0b70c0",
-    "division_membership_reconciliation.csv": "7143bdbff628bd52a38fb6bc860d3e96f18c2ac5a5a72286fca24b647e47a707",
-    "division_membership_reconciliation.parquet": "1320aeebe47a5f440098f8c6810663bdc8499d06819eaaef42b603b8fb34353d",
-    "player_benchmark_changes.parquet": "fd2d0eb1f50394ec5dedad0b5ae5fe29ec4a05f683b639bfed7352cbc2c9090f",
-    "season=2025/peer_benchmark_reference.parquet": "1afb0686c933096c497d42e52ccac1a6e3e9fe7ec51ae76bc8a679c2b6f86d9a",
-    "season=2025/player_peer_features.parquet": "3ea74d0f78955ff42bad2adaf54e536388996e244d7592fbd625440b853355ec",
-    "season=2025/player_skill_peer_features.parquet": "ba8c210174b828bcd50c886531dc3e618dee9bc2a699f6bb31a96c330337dd4f",
-    "season=2026/peer_benchmark_reference.parquet": "4f1d7bf55dd5c477429d00c4c19e621488fc20ccdb1cf775cda5107789b7bd78",
-    "season=2026/player_peer_features.parquet": "29559763376a70dcbbdcd79e03d3a2c0a91928eb09c1872a4a84634274ab83cf",
-    "season=2026/player_skill_peer_features.parquet": "f00c8235337632581f12e4d72b04f3271d42c53b1fc812bc8ad3d7efeed8b412",
+    "benchmark_population_comparison.csv": "b3d2916df54deadfd4b8615e1825590bb84a422a98069f2e127d2c279c5506f2",
+    "cohort_45/season=2025/player_peer_features.parquet": "e4504582892f1dcc2708563964fd66b33e8f929f7cc7a74433077d8aaf85fbbb",
+    "cohort_45/season=2025/player_skill_peer_features.parquet": "520b003bac611d441a5cafd0d2a6a2b1921622f9ae5e8b46c8591f904c960c84",
+    "cohort_45/season=2026/player_peer_features.parquet": "3166507da97e993e62a422d5b7fd7c9c078399b87585ef0614f138e00b92500b",
+    "cohort_45/season=2026/player_skill_peer_features.parquet": "49131ba12bee6af76ebc0ea84626614b44a4162a4b277d1693e25c2552676f65",
+    "division_membership_reconciliation.csv": "814d4f44884a07692cd8ac0c22e7a9bf95464618547226f55a057d8c431c0da4",
+    "division_membership_reconciliation.parquet": "c3f12ebc444d62c3e6fc1b8ccbfeee5090adf60641d2288da0425e42baaec7a1",
+    "player_benchmark_changes.parquet": "18677448e7f7cd43e5d3a9497bf1a8f78859caaae4b8fa2175861dd1b427ad79",
+    "season=2025/peer_benchmark_reference.parquet": "ef8fc13f4f2e9c6d9aafb1b82020aaf3ab67737eb49382be00ffa897b0a50582",
+    "season=2025/player_peer_features.parquet": "71cf3c8e92ab2b4aa249a49ae9923fac50d5de9707ec5d84a5e1c8391d6a4b7e",
+    "season=2025/player_skill_peer_features.parquet": "9dd1ae91886493df69b6b5d6ad561977c6253759911a2425ba56b4ea8a243b66",
+    "season=2026/peer_benchmark_reference.parquet": "d719085fefcf6bb4a02c9781d01663bd4e9a050b33ddbaddd942136ef9f7bd21",
+    "season=2026/player_peer_features.parquet": "6be24c281fb659416761b80eae56f45ca0d18cc272e907f87493b82a99d60f9c",
+    "season=2026/player_skill_peer_features.parquet": "1263f3a1064c99e9e86fd13c076d182594d4af51df989da053da8f52cf557b78",
     "wcbb_team_membership.csv": "9df4facc9c0bedc73e8b334c60fb44c61d3462d5799a7925fa61187dba6dcf8d",
     "wcbb_team_membership.parquet": "4b5aa196e7b853a95b4329e7aefc8b9562581c887266727e92d9c6328f8a38c2"
   }

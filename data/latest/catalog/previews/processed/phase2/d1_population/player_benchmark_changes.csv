@@ -1,21 +1,21 @@
 api_season,player_id,team_id,fingerprint_total_per100_position_pctile_d1,functional_strength_tags_d1,fingerprint_total_per100_position_pctile_provider,functional_strength_tags_provider,fingerprint_total_percentile_change,functional_tags_changed
 2025,4433051,2502,33.86243386243386,"[""Transition""]",33.86243386243386,"[""Transition""]",0.0,False
-2025,5106147,239,92.6984126984127,"[""Defensive activity"", ""Shooting / spacing"", ""Transition""]",92.6984126984127,"[""Defensive activity"", ""Shooting / spacing"", ""Transition""]",0.0,False
-2025,5109309,2032,68.50048685491724,"[""Defensive activity""]",68.50048685491724,"[""Defensive activity""]",0.0,False
-2025,5175685,2670,,[],,[],,False
-2025,5178396,2582,43.08666017526777,"[""Creation / playmaking"", ""Defensive activity""]",43.08666017526777,"[""Creation / playmaking"", ""Defensive activity""]",0.0,False
-2025,5240221,156,67.9649464459591,"[""Rebounding / second chance"", ""Shooting / spacing""]",67.9649464459591,"[""Rebounding / second chance"", ""Shooting / spacing""]",0.0,False
-2025,5242151,2117,52.06349206349206,"[""Finishing"", ""Rebounding / second chance""]",52.06349206349206,"[""Finishing"", ""Rebounding / second chance""]",0.0,False
-2025,5311745,26,93.71957156767283,"[""Rebounding / second chance"", ""Shooting / spacing""]",93.71957156767283,"[""Rebounding / second chance"", ""Shooting / spacing""]",0.0,False
-2025,5313811,2241,,[],,[],,False
-2025,5315490,2545,28.529698149951315,"[""Rebounding / second chance"", ""Shooting / spacing""]",28.529698149951315,"[""Rebounding / second chance"", ""Shooting / spacing""]",0.0,False
-2026,5108967,2630,12.784090909090908,[],12.784090909090908,[],0.0,False
-2026,5176898,349,88.72814948764317,"[""Finishing"", ""Rebounding / second chance"", ""Shooting / spacing"", ""Transition""]",88.72814948764317,"[""Finishing"", ""Rebounding / second chance"", ""Shooting / spacing"", ""Transition""]",0.0,False
-2026,5239470,2752,51.84659090909091,"[""Defensive activity""]",51.84659090909091,"[""Defensive activity""]",0.0,False
-2026,5241975,2429,,[],,[],,False
-2026,5312033,44,,[],,[],,False
-2026,5314916,27,21.338155515370705,"[""Finishing""]",21.338155515370705,"[""Finishing""]",0.0,False
-2026,5315821,112358,,[],,[],,False
-2026,5458152,299,,[],,[],,False
-2026,5461510,2439,,[],,[],,False
+2025,5106149,2168,18.01363193768257,"[""Rebounding / second chance""]",18.01363193768257,"[""Rebounding / second chance""]",0.0,False
+2025,5109310,315,6.243386243386244,"[""Creation / playmaking"", ""Defensive activity""]",6.243386243386244,"[""Creation / playmaking"", ""Defensive activity""]",0.0,False
+2025,5175687,158,,[],,[],,False
+2025,5178399,305,,[],,[],,False
+2025,5240225,93,,[],,[],,False
+2025,5242154,2117,,[],,[],,False
+2025,5311754,30,98.19863680623175,"[""Creation / playmaking"", ""Defensive activity"", ""Finishing"", ""Rebounding / second chance"", ""Transition""]",98.19863680623175,"[""Creation / playmaking"", ""Defensive activity"", ""Finishing"", ""Rebounding / second chance"", ""Transition""]",0.0,False
+2025,5313815,2272,,[],,[],,False
+2025,5315494,2545,2.2222222222222223,[],2.2222222222222223,[],0.0,False
+2026,5109013,2724,,[],,[],,False
+2026,5176901,349,81.96333530455352,"[""Rebounding / second chance"", ""Shooting / spacing""]",81.96333530455352,"[""Rebounding / second chance"", ""Shooting / spacing""]",0.0,False
+2026,5239475,183,,[],,[],,False
+2026,5241992,2599,,[],,[],,False
+2026,5312088,228,,[],,[],,False
+2026,5314922,71,,[],,[],,False
+2026,5316859,2916,4.612655233589592,"[""Rebounding / second chance""]",4.612655233589592,"[""Rebounding / second chance""]",0.0,False
+2026,5458157,299,31.145251396648046,"[""Shooting / spacing""]",31.145251396648046,"[""Shooting / spacing""]",0.0,False
+2026,5461509,2439,,[],,[],,False
 2026,5475422,2504,,[],,[],,False
