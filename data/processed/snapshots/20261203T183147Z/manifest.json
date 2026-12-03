@@ -1,0 +1,194 @@
+{
+  "status": "PASS_WITH_REVIEW",
+  "feature_version": "phase1_v1",
+  "player_rows": 1117,
+  "skill_rows": 23457,
+  "player_null_counts": {
+    "fingerprint_impact_off_per100": 0,
+    "fingerprint_impact_def_per100": 0,
+    "fingerprint_impact_total_per100": 0,
+    "minutes_total_est": 0,
+    "minutes_share_est": 0,
+    "usage_pct": 2,
+    "assisted_rate_pct": 43,
+    "turnover_pct_display": 2,
+    "position_group": 0,
+    "minutes_sample_tier": 0,
+    "games_sample_tier": 0,
+    "playing_time_tier": 0,
+    "creation_context": 0,
+    "impact_balance": 0,
+    "identity_consistency_status": 0,
+    "evidence_status": 0,
+    "feature_qa_flags": 0,
+    "feature_version": 0,
+    "analysis_population": 0,
+    "derived_rate_model": 0,
+    "season_status": 0
+  },
+  "skill_null_counts": {
+    "skill_impact_off_per100": 0,
+    "skill_impact_def_per100": 0,
+    "skill_impact_total_per100": 0,
+    "functional_skill_group": 0,
+    "player_display_name": 0,
+    "player_fingerprint_minutes": 0,
+    "player_games_played": 0,
+    "player_evidence_status": 0,
+    "player_identity_consistency_status": 0,
+    "feature_version": 0,
+    "analysis_population": 0,
+    "derived_rate_model": 0,
+    "season_status": 0
+  },
+  "classifications": {
+    "position_group": {
+      "Guard": 647,
+      "Forward": 381,
+      "Center": 85,
+      "Unknown": 4
+    },
+    "minutes_sample_tier": {
+      "Small": 375,
+      "Established": 296,
+      "Developing": 282,
+      "Very small": 164
+    },
+    "games_sample_tier": {
+      "Small": 458,
+      "Established": 442,
+      "Developing": 192,
+      "Very small": 25
+    },
+    "playing_time_tier": {
+      "Regular rotation": 388,
+      "Limited rotation": 352,
+      "Rotation anchor": 211,
+      "Minimal": 166
+    },
+    "creation_context": {
+      "Mixed": 451,
+      "Mostly assisted": 324,
+      "Unknown": 192,
+      "More self-created": 150
+    },
+    "impact_balance": {
+      "Offensive-leaning": 402,
+      "Balanced": 237,
+      "Unknown": 190,
+      "Mixed-sign": 151,
+      "Defensive-leaning": 137
+    },
+    "identity_consistency_status": {
+      "Agreement": 1099,
+      "Review required": 18
+    },
+    "evidence_status": {
+      "Small sample": 580,
+      "Ready": 476,
+      "Missing key metric": 43,
+      "Identity review": 18
+    }
+  },
+  "flag_counts": {
+    "INVALID_FRACTION:fingerprint_usage": 2,
+    "INVALID_FRACTION:fingerprint_assisted_rate": 0,
+    "INVALID_FRACTION:TOV%": 2,
+    "INVALID_OR_MISSING_POSSESSIONS": 0,
+    "GAME_COUNT_REVIEW": 0,
+    "MINUTES_RECONCILIATION_REVIEW": 0
+  },
+  "season_rows": {
+    "2025": 564,
+    "2026": 553
+  },
+  "unknown_skill_count": 0,
+  "full_source_percentiles": "Preserved unchanged; original raw skill-impact ranks, not recalculated on cohort or per-100 rates",
+  "unresolved_issues": "Source name variants require review; small samples and invalid fractions remain labeled, never imputed.",
+  "source_run_id": "20261203T183147Z",
+  "source_qa": [
+    {
+      "api_season": 2025,
+      "academic_season": "2025-26",
+      "status": "PASS",
+      "team_count": 45,
+      "player_count": 564,
+      "fingerprint_player_count": 564,
+      "skill_impact_rows": 11844,
+      "four_factor_rows": 135,
+      "bpi_rows": 45,
+      "team_id_discrepancies": 0,
+      "unkeyed_source_team_stats_rows": 0,
+      "max_team_netpoints_component_delta": 0.016667,
+      "percentile_universe": "FULL SOURCE SEASON, NOT SELECTED 45 TEAMS",
+      "independent_roster_verification": "NOT_PERFORMED",
+      "sources": {
+        "team_data": {
+          "url": "https://espnanalytics.com/api/team-data?league=wcbb&season=2025",
+          "sha256": "c25b2b149eb709d17d5608acd6031bc5a4cb6a8e6b46e2f426bec7752206a35d",
+          "bytes": 3134931
+        },
+        "fingerprint_data": {
+          "url": "https://espnanalytics.com/api/fingerprint-data?league=wcbb&season=2025",
+          "sha256": "a04efd802df947fb1cf3643dc62d6dd62bb7cd7d85234b0cd78c40ec06ac495c",
+          "bytes": 14497692
+        }
+      },
+      "retrieved_utc": "2026-11-23T20:54:47Z"
+    },
+    {
+      "api_season": 2026,
+      "academic_season": "2026-27",
+      "status": "PASS",
+      "team_count": 45,
+      "player_count": 553,
+      "fingerprint_player_count": 553,
+      "skill_impact_rows": 11613,
+      "four_factor_rows": 135,
+      "bpi_rows": 45,
+      "team_id_discrepancies": 0,
+      "unkeyed_source_team_stats_rows": 15,
+      "max_team_netpoints_component_delta": 0.04,
+      "percentile_universe": "FULL SOURCE SEASON, NOT SELECTED 45 TEAMS",
+      "independent_roster_verification": "NOT_PERFORMED",
+      "sources": {
+        "team_data": {
+          "url": "https://espnanalytics.com/api/team-data?league=wcbb&season=2026",
+          "sha256": "a9e486db47e340ea0235c0664ab19245b8ab39d5a2a3a44bc76fe5e85155b699",
+          "bytes": 3577768
+        },
+        "fingerprint_data": {
+          "url": "https://espnanalytics.com/api/fingerprint-data?league=wcbb&season=2026",
+          "sha256": "cbd77cfba28fc09c6ab7709ecd3226a3da74437b7ebbe810f3ecf3e0006c2948",
+          "bytes": 17115769
+        }
+      },
+      "retrieved_utc": "2026-12-03T18:31:46Z",
+      "player_identity_changes": {
+        "added": [
+          5241800
+        ],
+        "removed": []
+      }
+    }
+  ],
+  "rule_sha256": {
+    "player_feature_rules_v1.json": "f0e476d313e43ebcbc4eb6a44a5732a0e50def93149f2ebb1c66368dea1d7719",
+    "skill_taxonomy_v1.csv": "4477033c89b9a93b38a1964f241269c53f4f14d72814d45b7ee274aee16d5084"
+  },
+  "output_sha256": {
+    "player_features.duckdb": "56e75c04b7cb5123e2b32eb86b34a6c48be76b16a4a3d51f3c3654f52c7728e0",
+    "player_skill_features.csv": "6fe5fe8b2c442e4b6152fda88ec9be8d8fac1aa5658316767e08f8e6daf7b97a",
+    "player_features.csv": "2bfaca6fd3b9f67f7b9635cc62d9d62884a63e30ba18ba2b3992d1c29463ce50",
+    "player_features.parquet": "2c66543c24cd3c9953837f2cd92cd7c09727ceec28e87170d7bfe849f6311129",
+    "player_skill_features.parquet": "0f39ee6c72dca2f79afe9e990073ecfa1970707bba15c5e74ec4080ffdb9001f",
+    "season=2026/player_skill_features.csv": "3e1b2b8e1a8e3f97d9791c28b7ee9c4092459d458e622219b64835e21168c2b5",
+    "season=2026/player_features.csv": "ec487a6cd419e027528d513a46ab3c4b310928f2d5a4e282af7f1034efb05144",
+    "season=2026/player_features.parquet": "77fdf76d4c30b25757448261cc3bee7b42d652f33056c06aeff229e5046a4df9",
+    "season=2026/player_skill_features.parquet": "5cbc9c6b0ac33b181fb3f4b17178ec979ec40e8e8ca5d591434d7ecbb08e5fb7",
+    "season=2025/player_skill_features.csv": "708ac9870592d400e99c4a33d3c5ab61d1bd3245d6aa73142a70f9cb897f304e",
+    "season=2025/player_features.csv": "401ee5e7c54057181d88eefca1474e4ed2cbd0ff7c806a27798029a70146714c",
+    "season=2025/player_features.parquet": "4194048fbbdd6d3d08aae8a82207d1a4e3770c6f8f1ad6f9da9a75be03a20350",
+    "season=2025/player_skill_features.parquet": "84e1445d419b84ae2791ee40023da832761f694bb8157e948a87bed62ff1ec4e"
+  }
+}
