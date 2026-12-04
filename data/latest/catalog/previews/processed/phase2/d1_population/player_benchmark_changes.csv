@@ -2,20 +2,20 @@ api_season,player_id,team_id,fingerprint_total_per100_position_pctile_d1,functio
 2025,4433051,2502,33.86243386243386,"[""Transition""]",33.86243386243386,"[""Transition""]",0.0,False
 2025,5106149,2168,18.01363193768257,"[""Rebounding / second chance""]",18.01363193768257,"[""Rebounding / second chance""]",0.0,False
 2025,5109311,2514,86.56084656084656,"[""Creation / playmaking"", ""Defensive activity"", ""Finishing""]",86.56084656084656,"[""Creation / playmaking"", ""Defensive activity"", ""Finishing""]",0.0,False
-2025,5175688,130,84.76144109055501,"[""Defensive activity"", ""Rebounding / second chance"", ""Shooting / spacing""]",84.76144109055501,"[""Defensive activity"", ""Rebounding / second chance"", ""Shooting / spacing""]",0.0,False
-2025,5178400,311,,[],,[],,False
-2025,5240227,305,67.86757546251218,"[""Shooting / spacing"", ""Transition""]",67.86757546251218,"[""Shooting / spacing"", ""Transition""]",0.0,False
-2025,5242161,2934,,[],,[],,False
-2025,5311758,264,57.1080817916261,"[""Finishing"", ""Rebounding / second chance""]",57.1080817916261,"[""Finishing"", ""Rebounding / second chance""]",0.0,False
-2025,5313826,2344,,[],,[],,False
-2025,5315506,2250,49.75657254138267,"[""Rebounding / second chance"", ""Shooting / spacing""]",49.75657254138267,"[""Rebounding / second chance"", ""Shooting / spacing""]",0.0,False
-2026,5109049,325,83.1981460023175,"[""Defensive activity"", ""Finishing"", ""Shooting / spacing"", ""Transition""]",83.1981460023175,"[""Defensive activity"", ""Finishing"", ""Shooting / spacing"", ""Transition""]",0.0,False
-2026,5176903,130,90.82191780821918,"[""Defensive activity"", ""Rebounding / second chance""]",90.82191780821918,"[""Defensive activity"", ""Rebounding / second chance""]",0.0,False
-2026,5239475,183,,[],,[],,False
-2026,5241991,2483,,[],,[],,False
-2026,5312044,350,,[],,[],,False
-2026,5314921,2253,71.90034762456547,"[""Creation / playmaking"", ""Finishing"", ""Shooting / spacing""]",71.90034762456547,"[""Creation / playmaking"", ""Finishing"", ""Shooting / spacing""]",0.0,False
-2026,5316858,2916,,[],,[],,False
-2026,5458156,299,,[],,[],,False
-2026,5461509,2439,,[],,[],,False
+2025,5175689,135,,[],,[],,False
+2025,5178402,2031,86.98412698412699,"[""Finishing"", ""Shooting / spacing""]",86.98412698412699,"[""Finishing"", ""Shooting / spacing""]",0.0,False
+2025,5240228,2473,36.368062317429406,"[""Finishing""]",36.368062317429406,"[""Finishing""]",0.0,False
+2025,5242168,2309,,[],,[],,False
+2025,5311769,275,,[],,[],,False
+2025,5313828,2344,,[],,[],,False
+2025,5315510,204,38.51022395326193,"[""Shooting / spacing""]",38.51022395326193,"[""Shooting / spacing""]",0.0,False
+2026,5109059,2309,6.70045045045045,"[""Creation / playmaking""]",6.70045045045045,"[""Creation / playmaking""]",0.0,False
+2026,5176906,2142,,[],,[],,False
+2026,5239478,158,,[],,[],,False
+2026,5241998,71,45.38288288288288,"[""Creation / playmaking"", ""Shooting / spacing""]",45.38288288288288,"[""Creation / playmaking"", ""Shooting / spacing""]",0.0,False
+2026,5312224,2729,3.490990990990991,[],3.490990990990991,[],0.0,False
+2026,5314923,2181,18.13063063063063,[],18.13063063063063,[],0.0,False
+2026,5316859,2916,4.11036036036036,[],4.11036036036036,[],0.0,False
+2026,5458158,299,,[],,[],,False
+2026,5461510,2439,,[],,[],,False
 2026,5475422,2504,,[],,[],,False
