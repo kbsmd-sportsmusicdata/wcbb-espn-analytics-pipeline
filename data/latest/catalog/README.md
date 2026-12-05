@@ -1,6 +1,6 @@
 # WCBB Parquet dataset catalog
 
-Publication run: `20261204T223857Z`
+Publication run: `20261204T235312Z`
 
 Canonical latest, frozen, processed and stable benchmark Parquet files; immutable archival copies are not reprofiled.
 

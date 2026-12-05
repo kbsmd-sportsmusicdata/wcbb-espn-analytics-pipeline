@@ -105,7 +105,7 @@
   "unknown_skill_count": 0,
   "full_source_percentiles": "Preserved unchanged; original raw skill-impact ranks, not recalculated on cohort or per-100 rates",
   "unresolved_issues": "Source name variants require review; small samples and invalid fractions remain labeled, never imputed.",
-  "source_run_id": "20261204T223857Z",
+  "source_run_id": "20261204T235312Z",
   "source_qa": [
     {
       "api_season": 2025,
@@ -163,7 +163,7 @@
           "bytes": 17143518
         }
       },
-      "retrieved_utc": "2026-12-04T22:38:56Z",
+      "retrieved_utc": "2026-12-04T23:53:11Z",
       "player_identity_changes": {
         "added": [],
         "removed": []
@@ -175,18 +175,18 @@
     "skill_taxonomy_v1.csv": "4477033c89b9a93b38a1964f241269c53f4f14d72814d45b7ee274aee16d5084"
   },
   "output_sha256": {
-    "player_features.duckdb": "528cf462b615b909fb01fe2627da7656ff8dcc6bd33d313993872f7b179b2d5c",
-    "player_skill_features.csv": "177e8d18243962e88989267a6578f1df2e2fbcc1e58b56c00498b9d9a33e1982",
-    "player_features.csv": "4a39e979b5ebc6893bf8f8b93bb84145672e0dc769a8e79018c3872b6df87478",
-    "player_features.parquet": "f9bdc8124e0ef63b13e7838a0ff8d0e5243d317d1dc1302caa56a9ca29cfed11",
-    "player_skill_features.parquet": "c1ec76e83c1e50c87d1dade5d23bd5400d598742097de02e92ec07f80786757f",
-    "season=2026/player_skill_features.csv": "ca76a9628d20afd4cf923956f3415b6eee2f0d9f826f8392af01df1eed8d5469",
-    "season=2026/player_features.csv": "44450de63d37094ee7368085bfeb51aa0a1ba3f178a1b342f4b0a5c64260d6ba",
-    "season=2026/player_features.parquet": "3c8e2d46e6f932ef591f8ea255e8387a772c5d5fdc26995577483c0b1dd87820",
-    "season=2026/player_skill_features.parquet": "27b1928d9598d88b3b5e5a1d661e05a9244bdd75a159e13e5672ece588f5eb15",
-    "season=2025/player_skill_features.csv": "708ac9870592d400e99c4a33d3c5ab61d1bd3245d6aa73142a70f9cb897f304e",
+    "player_features.csv": "60310a0987bbfed24a97d05ad753c51d40180abc90412cd9b86c60f6e9499408",
+    "player_skill_features.csv": "11e8ea3f23f523afe7d23e295209c133563bb2f4e00d9476417179f9c5c14f62",
+    "player_skill_features.parquet": "7990a20e14764eabc2303e10a37c7c285e95b11bd1ffd69c555b5312ba8b9bfb",
+    "player_features.parquet": "d2a5d97a0214c94afc285848eb83de9548a8f990624c858d7e22bf78b061517c",
+    "player_features.duckdb": "f07386cc793ecc87f8b13471b1d2d1c848f53417d958bc3aa8c58f0ce4492596",
+    "season=2026/player_features.csv": "db88d5b656f2c36b0c98c2ff13d0ca736a7df7d6bab1ef990888f7cbe60c2b48",
+    "season=2026/player_skill_features.csv": "53528a010d4fa473408ae1f31e507b3b6a8fb2e1133a36ce807eb7fd7670029c",
+    "season=2026/player_skill_features.parquet": "a437c7cd9c40269b28b072652d708b1d988ce51774355ea4e1fbd2a03d53b873",
+    "season=2026/player_features.parquet": "0fe67af94f6bc95c4d62f6a3d810bb6ed9186a32637352d213b7d72ae0fe0b5f",
     "season=2025/player_features.csv": "401ee5e7c54057181d88eefca1474e4ed2cbd0ff7c806a27798029a70146714c",
-    "season=2025/player_features.parquet": "4194048fbbdd6d3d08aae8a82207d1a4e3770c6f8f1ad6f9da9a75be03a20350",
-    "season=2025/player_skill_features.parquet": "84e1445d419b84ae2791ee40023da832761f694bb8157e948a87bed62ff1ec4e"
+    "season=2025/player_skill_features.csv": "708ac9870592d400e99c4a33d3c5ab61d1bd3245d6aa73142a70f9cb897f304e",
+    "season=2025/player_skill_features.parquet": "84e1445d419b84ae2791ee40023da832761f694bb8157e948a87bed62ff1ec4e",
+    "season=2025/player_features.parquet": "4194048fbbdd6d3d08aae8a82207d1a4e3770c6f8f1ad6f9da9a75be03a20350"
   }
 }
