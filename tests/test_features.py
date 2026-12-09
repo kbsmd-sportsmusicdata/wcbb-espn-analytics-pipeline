@@ -99,3 +99,37 @@ def test_missing_inputs_and_historical_labels():
     assert a.evidence_status.iloc[0]=='Missing key metric'
     assert a.minutes_sample_tier.iloc[0]=='Unknown'
     assert a.creation_context.iloc[0]=='Unknown'
+
+
+@pytest.mark.parametrize('display,fingerprint,method', [
+    ('Savvy Swords','Savannah Swords','Player ID + team + surname'),
+    ('Theresa Hagans Jr.','Theresa Hagans','Player ID + team + surname'),
+    ('Mahogany Chandler-Roberts','Mahogany Chandler-Robert','Player ID + team + cut-off name'),
+    ('Cristina Sanchez Cerqueira','Cristina Sánchez Cerquei','Player ID + team + cut-off name'),
+])
+def test_identity_variants_reach_features_skills_and_qa(display,fingerprint,method):
+    p,s=inputs();p['DISPLAY_NAME']=display;p['fingerprint_player_name']=fingerprint
+    a,b,q=build(p,s)
+    pd.testing.assert_frame_equal(a[p.columns],p)
+    assert a.identity_consistency_status.iloc[0]=='Agreement'
+    assert a.identity_match_method.iloc[0]==method
+    assert a.evidence_status.iloc[0]=='Ready'
+    assert b.player_identity_consistency_status.iloc[0]=='Agreement'
+    assert b.player_evidence_status.iloc[0]=='Ready'
+    assert q['identity_match_methods']=={method:1}
+
+
+@pytest.mark.parametrize('limited_sample,expected', [
+    (True,'Small sample'),
+    (False,'Missing key metric'),
+])
+def test_identity_variant_keeps_other_evidence_limits(limited_sample,expected):
+    p,s=inputs();p['DISPLAY_NAME']='Savvy Swords';p['fingerprint_player_name']='Savannah Swords'
+    if limited_sample:
+        p['fingerprint_minutes']=10.;p['MIN_PLAYED']=5.;p['GAMES_PLAYED']=2;p['fingerprint_games']=2
+    else:
+        p['fingerprint_usage']=1.2
+    a,b,_=build(p,s)
+    assert a.identity_consistency_status.iloc[0]=='Agreement'
+    assert a.evidence_status.iloc[0]==expected
+    assert b.player_evidence_status.iloc[0]==expected

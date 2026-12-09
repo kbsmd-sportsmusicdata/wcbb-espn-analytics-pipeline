@@ -32,6 +32,35 @@ def normalized_name(value):
     if not isinstance(value,str): return ''
     return ''.join(c for c in unicodedata.normalize('NFKD',value).casefold() if c.isalnum() and not unicodedata.combining(c))
 
+NAME_SUFFIXES = {'jr','sr','ii','iii','iv','v'}
+FINGERPRINT_NAME_LIMIT = 24  # the fingerprint feed cuts player names off at this many characters
+
+def surname(value):
+    """Last word of a name after dropping generational suffixes (Jr., Sr., II-V), normalized like normalized_name."""
+    if not isinstance(value,str): return ''
+    words=[normalized_name(w) for w in value.split()]
+    words=[w for w in words if w and w not in NAME_SUFFIXES]
+    return words[-1] if words else ''
+
+def identity_match(p):
+    """Rows are already joined on the ESPN player ID (KEY). A row is in agreement when the team IDs match and
+    either the normalized names match exactly, or the surnames match (nickname or suffix variants such as
+    'Savvy Swords' / 'Savannah Swords' or 'Theresa Hagans Jr.' / 'Theresa Hagans'), or the fingerprint name is
+    exactly FINGERPRINT_NAME_LIMIT characters long and is the start of a longer team-data name (the feed cut it off,
+    as in 'Mahogany Chandler-Robert'). Returns (identity, method)."""
+    blank=pd.Series('',index=p.index)
+    shown=p.get('DISPLAY_NAME',blank); fp=p.get('fingerprint_player_name',blank)
+    names=shown.map(normalized_name); fpnames=fp.map(normalized_name)
+    team=number(p,'team_id')==number(p,'fingerprint_team_id')
+    exact=team&(names==fpnames)&names.ne('')
+    last=shown.map(surname); fplast=fp.map(surname)
+    by_surname=team&~exact&last.ne('')&(last==fplast)
+    raw_len=fp.fillna('').astype(str).str.len(); shown_len=shown.fillna('').astype(str).str.len()
+    prefix=pd.Series([bool(b) and a.startswith(b) for a,b in zip(names,fpnames)],index=p.index)
+    cut_off=team&~exact&~by_surname&raw_len.eq(FINGERPRINT_NAME_LIMIT)&shown_len.gt(FINGERPRINT_NAME_LIMIT)&prefix
+    method=pd.Series(np.select([exact,by_surname,cut_off],['Exact name','Player ID + team + surname','Player ID + team + cut-off name'],'Unresolved'),index=p.index)
+    return exact|by_surname|cut_off, method
+
 def tier(values, thresholds, labels):
     result=pd.Series('Unknown',index=values.index)
     for i,label in enumerate(labels):
@@ -45,7 +74,7 @@ def require(condition, message):
     if not condition: raise PipelineValidationError(message)
 
 def build_features(players, skills, rules, taxonomy):
-    """Copy all source columns, add 16 player and four skill features, validate output."""
+    """Copy all source columns, add descriptive features and identity evidence, validate output."""
     require(not players.empty and not skills.empty,'Empty processed input')
     for frame,key in [(players,KEY),(skills,KEY+['skill'])]:
         require(set(key+['team_id']) <= set(frame),'Missing processed identity key')
@@ -80,11 +109,12 @@ def build_features(players, skills, rules, taxonomy):
     p.loc[known&(abs(off-deff)>rules['balance_relative_tolerance']*(abs(off)+abs(deff)))&(abs(off)>abs(deff)),'impact_balance']='Offensive-leaning'
     p.loc[known&(abs(off-deff)>rules['balance_relative_tolerance']*(abs(off)+abs(deff)))&(abs(deff)>abs(off)),'impact_balance']='Defensive-leaning'
     p.loc[known&(off*deff<0),'impact_balance']='Mixed-sign'
-    names=p.get('DISPLAY_NAME',pd.Series('',index=p.index)).map(normalized_name)
-    fpnames=p.get('fingerprint_player_name',pd.Series('',index=p.index)).map(normalized_name)
-    identity=(number(p,'team_id')==number(p,'fingerprint_team_id'))&(names==fpnames)&names.ne('')
-    # Identical player IDs establish the join; unresolved name variants still need review.
+    # Identical player IDs establish the join; a name variant with the same team and surname, or a fingerprint
+    # name cut off at 24 characters that starts the team-data name, is accepted;
+    # other unresolved name variants still need review. identity_match_method records which rule applied.
+    identity,method=identity_match(p)
     p['identity_consistency_status']=np.where(identity,'Agreement','Review required')
+    p['identity_match_method']=method
     missing=p[PLAYER_RATES+['minutes_total_est','minutes_share_est','usage_pct','assisted_rate_pct','turnover_pct_display']].isna().any(axis=1)|minutes.isna()|games.isna()
     p['evidence_status']='Ready'
     p.loc[(minutes<rules['ready_minutes'])|(games<rules['ready_games']),'evidence_status']='Small sample'
@@ -131,7 +161,8 @@ def build_features(players, skills, rules, taxonomy):
         'flag_counts':{flag:int(p.feature_qa_flags.str.contains(flag,regex=False).sum()) for flag in ['INVALID_FRACTION:fingerprint_usage','INVALID_FRACTION:fingerprint_assisted_rate','INVALID_FRACTION:TOV%','INVALID_OR_MISSING_POSSESSIONS','GAME_COUNT_REVIEW','MINUTES_RECONCILIATION_REVIEW']},
         'season_rows':{str(int(k)):int(v) for k,v in p.api_season.value_counts().items()},
         'unknown_skill_count':0,'full_source_percentiles':'Preserved unchanged; original raw skill-impact ranks, not recalculated on cohort or per-100 rates',
-        'unresolved_issues':'Source name variants require review; small samples and invalid fractions remain labeled, never imputed.'}
+        'identity_match_methods':{str(k):int(v) for k,v in p.identity_match_method.value_counts().items()},
+        'unresolved_issues':'Source name variants other than same-team surname or cut-off-name matches require review; small samples and invalid fractions remain labeled, never imputed.'}
     return p,s,qa
 
 def write_feature_bundle(players, skills, root: Path, destination: Path, source_manifest: dict):

@@ -173,13 +173,25 @@ The machine-readable dictionary is [`player_feature_dictionary_v1.csv`](../data/
 ## identity_consistency_status
 
 - **definition:** Review signal for linked source identities.
-- **formula rule:** Agreement if canonical team_id equals fingerprint_team_id and nonempty names match after Unicode accent/punctuation/case normalization; else Review required.
+- **formula rule:** After the ESPN player ID join, require matching team IDs and either nonempty normalized full names, matching surnames after removing Jr./Sr./II–V suffixes, or a fingerprint name exactly 24 raw characters long whose normalized form prefixes a longer team-data name. Otherwise Review required.
 - **units:** Category
 - **source columns:** team_id; fingerprint_team_id; DISPLAY_NAME; fingerprint_player_name
 - **grain:** Player-season
 - **comparison population:** Pointwise calculation on fixed 45-team cohort; no league ranking
 - **missing value behavior:** Missing identity evidence requires review; IDs never reassigned.
-- **validation thresholds:** Conservative nickname/truncation variants require human review even when player ID joins agree.
+- **validation thresholds:** Missing or mismatched teams, blank names, differing surnames without the 24-character prefix condition, and shorter partial names remain unresolved. IDs and source names are never reassigned.
+- **provenance:** Independently derived phase1_v1; not an official ESPN rating
+
+## identity_match_method
+
+- **definition:** Auditable reason for accepting or flagging the identity already joined by ESPN player ID.
+- **formula rule:** First matching rule wins: Exact name; Player ID + team + surname; Player ID + team + cut-off name. Otherwise Unresolved.
+- **units:** Category
+- **source columns:** team_id; fingerprint_team_id; DISPLAY_NAME; fingerprint_player_name
+- **grain:** Player-season
+- **comparison population:** Pointwise calculation on fixed 45-team cohort; no league ranking
+- **missing value behavior:** Unresolved when identity evidence is missing.
+- **validation thresholds:** Every accepted rule requires matching team IDs; cut-off matching requires exactly 24 raw fingerprint-name characters and a longer team-data name. Counts are recorded in the processed manifest's identity_match_methods field.
 - **provenance:** Independently derived phase1_v1; not an official ESPN rating
 
 ## evidence_status
