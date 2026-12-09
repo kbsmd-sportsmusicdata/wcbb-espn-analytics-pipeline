@@ -1,5 +1,5 @@
 {
-  "source_run_id": "20261204T235312Z",
+  "source_run_id": "20261209T023350Z",
   "population": "Full ESPN WCBB provider player feed; not independently verified NCAA roster coverage",
   "seasons": {
     "2025": {
@@ -14,14 +14,14 @@
       }
     },
     "2026": {
-      "reference_id": "2026_20261204T235311Z_36cda72d4a60",
-      "retrieved_utc": "2026-12-04T23:53:11Z",
+      "reference_id": "2026_20261209T023349Z_00a08dbd2154",
+      "retrieved_utc": "2026-12-09T02:33:49Z",
       "input_vintage": "Current ingestion response",
-      "player_rows": 5719,
-      "skill_rows": 120099,
+      "player_rows": 5765,
+      "skill_rows": 121065,
       "file_sha256": {
-        "players.parquet": "8f7ef95994d7c6331761e5e082e9aac6cbae2063801fa97e39331b37925bbaf1",
-        "skills.parquet": "199fa52bb472da85b6e9c5e144faa93de7b37cc9fa7d892930ba3f049f3ba60c"
+        "players.parquet": "1374daf98618f536d0a43a2e237025c6764cd6361f81c46bcc73be687435df91",
+        "skills.parquet": "f5105caad402ea81cabf5d57c645fe2b27404ae9ae7b4cdd660349f00add5d08"
       }
     }
   }
