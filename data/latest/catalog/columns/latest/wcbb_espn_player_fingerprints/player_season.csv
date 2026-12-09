@@ -33,7 +33,7 @@ data/latest/wcbb_espn_player_fingerprints/player_season.parquet,30,fingerprint_p
 data/latest/wcbb_espn_player_fingerprints/player_season.parquet,31,fingerprint_minutes,DOUBLE,float64,1118,1118,0,0.0,100.0,
 data/latest/wcbb_espn_player_fingerprints/player_season.parquet,32,fingerprint_games,BIGINT,int64,1118,1118,0,0.0,100.0,
 data/latest/wcbb_espn_player_fingerprints/player_season.parquet,33,fingerprint_usage,DOUBLE,float64,1118,1118,0,0.0,100.0,
-data/latest/wcbb_espn_player_fingerprints/player_season.parquet,34,fingerprint_assisted_rate,DOUBLE,float64,1118,1076,42,3.756708,96.243292,
+data/latest/wcbb_espn_player_fingerprints/player_season.parquet,34,fingerprint_assisted_rate,DOUBLE,float64,1118,1077,41,3.667263,96.332737,
 data/latest/wcbb_espn_player_fingerprints/player_season.parquet,35,fingerprint_avg_position,DOUBLE,float64,1118,1118,0,0.0,100.0,
 data/latest/wcbb_espn_player_fingerprints/player_season.parquet,36,fingerprint_off_raw,DOUBLE,float64,1118,1118,0,0.0,100.0,
 data/latest/wcbb_espn_player_fingerprints/player_season.parquet,37,fingerprint_def_raw,DOUBLE,float64,1118,1118,0,0.0,100.0,

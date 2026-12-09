@@ -33,7 +33,7 @@ data/processed/player_features.parquet,30,fingerprint_possessions,DOUBLE,float64
 data/processed/player_features.parquet,31,fingerprint_minutes,DOUBLE,float64,1118,1118,0,0.0,100.0,
 data/processed/player_features.parquet,32,fingerprint_games,BIGINT,int64,1118,1118,0,0.0,100.0,
 data/processed/player_features.parquet,33,fingerprint_usage,DOUBLE,float64,1118,1118,0,0.0,100.0,
-data/processed/player_features.parquet,34,fingerprint_assisted_rate,DOUBLE,float64,1118,1076,42,3.756708,96.243292,
+data/processed/player_features.parquet,34,fingerprint_assisted_rate,DOUBLE,float64,1118,1077,41,3.667263,96.332737,
 data/processed/player_features.parquet,35,fingerprint_avg_position,DOUBLE,float64,1118,1118,0,0.0,100.0,
 data/processed/player_features.parquet,36,fingerprint_off_raw,DOUBLE,float64,1118,1118,0,0.0,100.0,
 data/processed/player_features.parquet,37,fingerprint_def_raw,DOUBLE,float64,1118,1118,0,0.0,100.0,
@@ -54,7 +54,7 @@ data/processed/player_features.parquet,51,fingerprint_impact_total_per100,DOUBLE
 data/processed/player_features.parquet,52,minutes_total_est,DOUBLE,float64,1118,1118,0,0.0,100.0,
 data/processed/player_features.parquet,53,minutes_share_est,DOUBLE,float64,1118,1118,0,0.0,100.0,
 data/processed/player_features.parquet,54,usage_pct,DOUBLE,float64,1118,1116,2,0.178891,99.821109,
-data/processed/player_features.parquet,55,assisted_rate_pct,DOUBLE,float64,1118,1076,42,3.756708,96.243292,
+data/processed/player_features.parquet,55,assisted_rate_pct,DOUBLE,float64,1118,1077,41,3.667263,96.332737,
 data/processed/player_features.parquet,56,turnover_pct_display,DOUBLE,float64,1118,1115,3,0.268336,99.731664,
 data/processed/player_features.parquet,57,position_group,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
 data/processed/player_features.parquet,58,minutes_sample_tier,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
@@ -63,9 +63,10 @@ data/processed/player_features.parquet,60,playing_time_tier,VARCHAR,object,1118,
 data/processed/player_features.parquet,61,creation_context,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
 data/processed/player_features.parquet,62,impact_balance,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
 data/processed/player_features.parquet,63,identity_consistency_status,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
-data/processed/player_features.parquet,64,evidence_status,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
-data/processed/player_features.parquet,65,feature_qa_flags,VARCHAR,object,1118,1118,0,0.0,100.0,1113.0
-data/processed/player_features.parquet,66,feature_version,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
-data/processed/player_features.parquet,67,analysis_population,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
-data/processed/player_features.parquet,68,derived_rate_model,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
-data/processed/player_features.parquet,69,season_status,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
+data/processed/player_features.parquet,64,identity_match_method,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
+data/processed/player_features.parquet,65,evidence_status,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
+data/processed/player_features.parquet,66,feature_qa_flags,VARCHAR,object,1118,1118,0,0.0,100.0,1113.0
+data/processed/player_features.parquet,67,feature_version,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
+data/processed/player_features.parquet,68,analysis_population,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
+data/processed/player_features.parquet,69,derived_rate_model,VARCHAR,object,1118,1118,0,0.0,100.0,0.0
+data/processed/player_features.parquet,70,season_status,VARCHAR,object,1118,1118,0,0.0,100.0,0.0

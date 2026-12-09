@@ -16,21 +16,22 @@
       "Center": 143
     },
     "2026": {
-      "Guard": 1870,
-      "Forward": 809,
-      "Center": 118
+      "Guard": 1902,
+      "Forward": 826,
+      "Center": 123
     }
   },
   "position_status_counts": {
     "Available": 398,
-    "Provisional": 365,
-    "Ineligible exposure or identity": 351,
+    "Provisional": 369,
+    "Ineligible exposure or identity": 341,
+    "Source vintage mismatch": 6,
     "Unknown position": 4
   },
   "role_status_counts": {
     "Available": 397,
-    "Provisional": 365,
-    "Role unavailable": 356
+    "Provisional": 369,
+    "Role unavailable": 352
   },
   "reference_status_counts": {
     "Insufficient peers": 340,
@@ -40,34 +41,35 @@
     "Constant distribution": 90
   },
   "player_missing_percentiles": {
-    "usage_position_pctile": 356,
-    "efg_position_pctile": 355,
-    "efg_role_pctile": 356,
-    "ast40_position_pctile": 355,
-    "ast40_role_pctile": 356,
-    "reb40_position_pctile": 355,
-    "ftr_position_pctile": 355,
-    "tov_position_pctile": 355,
-    "tov_role_pctile": 356,
-    "assisted_rate_position_pctile": 355,
-    "fingerprint_off_per100_position_pctile": 355,
-    "fingerprint_def_per100_position_pctile": 355,
-    "fingerprint_total_per100_position_pctile": 355,
-    "fingerprint_total_per100_role_pctile": 356
+    "usage_position_pctile": 352,
+    "efg_position_pctile": 351,
+    "efg_role_pctile": 352,
+    "ast40_position_pctile": 351,
+    "ast40_role_pctile": 352,
+    "reb40_position_pctile": 351,
+    "ftr_position_pctile": 351,
+    "tov_position_pctile": 351,
+    "tov_role_pctile": 352,
+    "assisted_rate_position_pctile": 351,
+    "fingerprint_off_per100_position_pctile": 351,
+    "fingerprint_def_per100_position_pctile": 351,
+    "fingerprint_total_per100_position_pctile": 351,
+    "fingerprint_total_per100_role_pctile": 352
   },
   "skill_status_counts": {
-    "Ineligible exposure or identity": 7371,
+    "Ineligible exposure or identity": 7161,
     "Available": 6368,
-    "Provisional": 5840,
-    "Constant distribution": 3815,
+    "Provisional": 5904,
+    "Constant distribution": 3835,
+    "Source vintage mismatch": 126,
     "Unknown position": 84
   },
   "functional_status_counts": {
-    "Model-based candidate; film review required": 739,
-    "Ineligible or source vintage mismatch": 355,
+    "Model-based candidate; film review required": 743,
+    "Ineligible or source vintage mismatch": 351,
     "No qualifying candidate": 24
   },
-  "identity_review_observations": 18,
+  "identity_review_observations": 6,
   "provenance": {
     "2025": {
       "api_season": 2025,
@@ -101,21 +103,21 @@
     },
     "2026": {
       "api_season": 2026,
-      "retrieved_utc": "2026-12-09T02:33:49Z",
+      "retrieved_utc": "2026-12-09T21:52:28Z",
       "sources": {
         "team_data": {
           "url": "https://espnanalytics.com/api/team-data?league=wcbb&season=2026",
-          "sha256": "00a08dbd2154162cacb6fab0b1977ed599e50142f8831e98b6790aa51ab620d9",
-          "bytes": 3621245
+          "sha256": "ef136697805a09ce49b11ef33f6dbc75dad48dead2d5555935b09ed475c628d0",
+          "bytes": 3620287
         },
         "fingerprint_data": {
           "url": "https://espnanalytics.com/api/fingerprint-data?league=wcbb&season=2026",
-          "sha256": "2347cffdd9bd7be5898861898312bee4b3a28e84571cca02b0d0d498118d4de6",
-          "bytes": 17313187
+          "sha256": "dea7b7ed13af763e8bb1547101a01723f60db5723441c0b38f11893931f48269",
+          "bytes": 17314825
         }
       },
       "input_vintage": "Current ingestion response",
-      "reference_id": "2026_20261209T023349Z_00a08dbd2154",
+      "reference_id": "2026_20261209T215228Z_ef136697805a",
       "player_rows": 5765,
       "skill_rows": 121065,
       "fingerprint_coverage": 1.0,
@@ -125,8 +127,8 @@
         "skill_taxonomy_v1.csv": "4477033c89b9a93b38a1964f241269c53f4f14d72814d45b7ee274aee16d5084"
       },
       "file_sha256": {
-        "players.parquet": "1374daf98618f536d0a43a2e237025c6764cd6361f81c46bcc73be687435df91",
-        "skills.parquet": "f5105caad402ea81cabf5d57c645fe2b27404ae9ae7b4cdd660349f00add5d08"
+        "players.parquet": "9f35618304ee5d3cff0ff901a1c74773b805b1931941097a7daed3197e437a94",
+        "skills.parquet": "20a651762786784b743d7cc2716e647d53481314e5f85ee89ab88c5106022f24"
       }
     }
   },
@@ -150,25 +152,25 @@
     },
     "2026": {
       "total_players": 5765,
-      "eligible_players": 2797,
-      "identity_review": 206,
+      "eligible_players": 2851,
+      "identity_review": 83,
       "unknown_position": 92,
-      "below_or_missing_games": 1722,
-      "below_or_missing_minutes": 2740,
-      "below_or_missing_possessions": 2871,
+      "below_or_missing_games": 1720,
+      "below_or_missing_minutes": 2733,
+      "below_or_missing_possessions": 2866,
       "exposure_reconciliation_review": 0,
       "note": "Exclusion reason counts overlap; valid metric-specific counts are in the reference table."
     }
   },
   "function_candidate_breadth": {
-    "eligible_selected_players": 763,
-    "selected_players_with_candidates": 739,
+    "eligible_selected_players": 767,
+    "selected_players_with_candidates": 743,
     "interpretation": "Many parallel skill comparisons produce broad candidate coverage. Tags are descriptive film-review leads, not rarity or statistical significance claims."
   },
   "full_population_outputs": {
     "status": "PASS_WITH_REVIEW",
     "population": "Full ESPN WCBB provider player feed; not independently verified NCAA roster coverage",
-    "source_run_id": "20261209T023350Z",
+    "source_run_id": "20261209T215229Z",
     "seasons": {
       "2025": {
         "player_rows": 4677,
@@ -183,60 +185,60 @@
         "skill_rows": 121065,
         "team_ids": 470,
         "outside_cohort_players": 5211,
-        "eligible_players": 2797,
-        "source_reference_id": "2026_20261209T023349Z_00a08dbd2154"
+        "eligible_players": 2851,
+        "source_reference_id": "2026_20261209T215228Z_ef136697805a"
       }
     },
     "position_status_counts": {
-      "Ineligible exposure or identity": 4376,
+      "Ineligible exposure or identity": 4322,
       "Available": 3142,
-      "Provisional": 2797,
+      "Provisional": 2851,
       "Unknown position": 127
     },
     "role_status_counts": {
-      "Role unavailable": 4505,
+      "Role unavailable": 4451,
       "Available": 3140,
-      "Provisional": 2797
+      "Provisional": 2851
     },
     "skill_status_counts": {
-      "Ineligible exposure or identity": 91896,
+      "Ineligible exposure or identity": 90762,
       "Available": 50272,
-      "Provisional": 44752,
-      "Constant distribution": 29695,
+      "Provisional": 45616,
+      "Constant distribution": 29965,
       "Unknown position": 2667
     },
     "functional_status_counts": {
-      "Model-based candidate; film review required": 4793,
-      "Ineligible or source vintage mismatch": 4503,
-      "No qualifying candidate": 1146
+      "Model-based candidate; film review required": 4833,
+      "Ineligible or source vintage mismatch": 4449,
+      "No qualifying candidate": 1160
     },
     "reference_matches_cohort": true
   },
-  "source_run_id": "20261209T023350Z",
+  "source_run_id": "20261209T215229Z",
   "config_sha256": "93ad75a2609b2cb0ed90e7578f28ebe6e6b39ccfb0dcdef2cdf800650c0b8d6a",
   "output_sha256": {
-    "peer_benchmark_reference.csv": "bbba7c5a5d46518a999c0be2e2f11f478df789df7932611a932e694f3389cff3",
-    "player_skill_peer_features.parquet": "22719524a15c2f7a9eff6b29b7ae324268de5803d4a892fc0992be1b946bdfaa",
-    "player_skill_peer_features.csv": "f6f4b4fdd7a1785ed3b6e07d6779143d15312df0d4390e6fd031a4b03edc8b81",
-    "player_peer_features.parquet": "0fea7e259d514f8a3e457903106b61686c6e937720cf8965a7fe40fad14674d4",
-    "peer_benchmark_reference.parquet": "88b1cbc5974d3bea72f3c240a2890315d1de653f457bf18e95e0e0f317b3656e",
-    "peer_features.duckdb": "63d07e3aab2731ed409f040e0bad7b2fa0f777ab5f73b44c374832168db0a246",
-    "player_peer_features.csv": "8e4cc3bdd650ab7c70b79b1f393980ab9932d581636e66c91c78cdb64ef14b64",
-    "season=2026/peer_benchmark_reference.csv": "3101a2f25cf43908214eec3182c81ba489d34bb7949b529cc868440971c92a5d",
-    "season=2026/player_skill_peer_features.parquet": "a9a61d9f3c8ef9a2fb0cfaebcb49da0e918725a6015b22e4032ff62f5c7de539",
-    "season=2026/player_skill_peer_features.csv": "f013f0c07ea605c911939d792e473d2d415bfc8cc338633148192f4122d8f449",
-    "season=2026/player_peer_features.parquet": "0cefe50c4e435fb2586dd74ead527a4d054e154eca2b366302cc0e8fe4de705e",
-    "season=2026/peer_benchmark_reference.parquet": "6ef0d3a4bcf3a31cbb2775e820a4a078417bed69a2b34655aa37073a7ba9df66",
-    "season=2026/player_peer_features.csv": "a18c8e8e97f2ef538481d65e74760dc1978f1306fbc577ec699d1aef29e4fbd0",
-    "full_population/season=2026/player_skill_peer_features.parquet": "46e995690b8acc8658914c92871fd5c4c159049953bb274b63923db8b47d8cbb",
-    "full_population/season=2026/player_peer_features.parquet": "d8b2e7c1b6412850a4af5e8bfc6c0187483277194cdb6f6472843ecb3c088a2b",
-    "full_population/season=2025/player_skill_peer_features.parquet": "eae29898e810b1d70d1a6a409afeca552988423d035e51113c985ece8ab80a90",
-    "full_population/season=2025/player_peer_features.parquet": "075e81da47b779a2946de8adefdcc0be441124a83c906750f7d07a51ea2d1389",
-    "season=2025/peer_benchmark_reference.csv": "7e60fdfb59f859b6b5e4ba524ed3ba787db349e58cdc8b91eec27ca4953d0623",
-    "season=2025/player_skill_peer_features.parquet": "6206759ee11da16e0d6a7f3866ad8e910d25ed2bb5088f6e82404a83b1733be9",
-    "season=2025/player_skill_peer_features.csv": "637452a51fce8503c6c5773d828acb79d877a7a7c61d0eb3e0a3fa6fd33e10ae",
-    "season=2025/player_peer_features.parquet": "8d550ae1ea781c32c7181a44616c37c41ee89ba983e8b3f2a817bd95bdbe06ba",
-    "season=2025/peer_benchmark_reference.parquet": "08df8268a57b57cffbe5d9103957d9297a269a3974c61025f7faee91fe428828",
-    "season=2025/player_peer_features.csv": "a98618059863427d6611331dd7cc93ffd1455aa8c65cb29e20e44e42d84eeb12"
+    "player_skill_peer_features.csv": "0bf70bca1db032f3e2fb34b926bc1edf9f5d80f13ce5b4473a5152adbe8e596f",
+    "player_peer_features.parquet": "64e63aae3ffc91ce5d05f68186d8ee4e212131d90eeda6aea097b2733e5406cc",
+    "player_skill_peer_features.parquet": "9a6226adb09c51f071c4a38ae1219044e634f6be131243cae55fa43b8c2c128f",
+    "player_peer_features.csv": "283fae331d4fa2465e7a130cbc378a7c7d3de1097f87c5aafd1d989ee9f1f20e",
+    "peer_benchmark_reference.parquet": "59cd7d85c88433106b05c2f670a5804d8323d29b2e624f8c32187f24713ca2db",
+    "peer_benchmark_reference.csv": "ea092f04321d19f4c804cb150abc21df86f8af5383b85bbdd54524a31eae1dcb",
+    "peer_features.duckdb": "3788d7103f539652b695c29fbb52d9fd1579c7326acc83928e2d8bf65b200c77",
+    "season=2026/player_skill_peer_features.csv": "fca3a63ccb51514f7ddade936853b596c3d469c04471c556d42bd90c686da3fd",
+    "season=2026/player_peer_features.parquet": "28e4c3eca049284269d243f7dc46ec1f633707ee7462203575ec8fe79bf6d9ea",
+    "season=2026/player_skill_peer_features.parquet": "a718898a5a58dea170c889640e616e919b49fab28042da38f1efe4c44ca813f2",
+    "season=2026/player_peer_features.csv": "72cf76e5e43ff105953b35e7b8e4acb8d0dd65364bc7facf36069954c688689a",
+    "season=2026/peer_benchmark_reference.parquet": "d07bb3e30c96ad625f66446859b1c5325cf8edcae1cc8db47e86d316fb082fec",
+    "season=2026/peer_benchmark_reference.csv": "243c8ce41ad99912cf64713aa1e638ba420f667f7424ba166f682d2fef100a19",
+    "full_population/season=2026/player_peer_features.parquet": "be2a2bf5e296e62ee122ce7c0938a1c6bb56b85c6006cc02696cc44b25865d85",
+    "full_population/season=2026/player_skill_peer_features.parquet": "53e09e34cde8c0e115af0a83069554f0beab0d13e1ae73fb2e7d6aa7d01f2c66",
+    "full_population/season=2025/player_peer_features.parquet": "6c2d3cdd8e1fe2f6f554acc4bb774e084cf132990c7c4905aa0599db7f0deef7",
+    "full_population/season=2025/player_skill_peer_features.parquet": "102425c0bc89310536f4f37bb55cbe7318905408f56bd79b8f5ea92b6aff810a",
+    "season=2025/player_skill_peer_features.csv": "b12445fafbb6866c61339f3036f74c1805da60bf4405a5a62a1462aa978f60f7",
+    "season=2025/player_peer_features.parquet": "497407fa0c226088fbe2f3e54af808e4b55596157c42bf451f209e9c2539792e",
+    "season=2025/player_skill_peer_features.parquet": "3580a55a9ca6faac3a9d130c332e15a71622fc1072125084af2d9c27e4324c9a",
+    "season=2025/player_peer_features.csv": "1ef1bde22109978fd92e286ee3aaa7b994d7ddc8174ed24478b054371f86ab73",
+    "season=2025/peer_benchmark_reference.parquet": "69a947b84d38b1790fd6d9547be838ed04f92c8ad0e7ba32c1c2ae84d695598f",
+    "season=2025/peer_benchmark_reference.csv": "477cc4ac6419c8ddd54e3f49ba704b3958fede2a97e7e4e9446b06cad20b1bef"
   }
 }
