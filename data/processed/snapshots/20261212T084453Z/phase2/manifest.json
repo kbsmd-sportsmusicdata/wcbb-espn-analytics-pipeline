@@ -1,0 +1,244 @@
+{
+  "status": "PASS_WITH_REVIEW",
+  "version": "phase2_v1",
+  "player_rows": 1120,
+  "skill_rows": 23520,
+  "reference_rows": 1020,
+  "population": "Full ESPN WCBB provider player feed; not independently verified NCAA roster coverage",
+  "source_population_rows": {
+    "2025": 4677,
+    "2026": 5783
+  },
+  "eligible_source_positions": {
+    "2025": {
+      "Guard": 2054,
+      "Forward": 945,
+      "Center": 143
+    },
+    "2026": {
+      "Guard": 1933,
+      "Forward": 845,
+      "Center": 133
+    }
+  },
+  "position_status_counts": {
+    "Available": 398,
+    "Provisional": 377,
+    "Ineligible exposure or identity": 335,
+    "Source vintage mismatch": 6,
+    "Unknown position": 4
+  },
+  "role_status_counts": {
+    "Available": 397,
+    "Provisional": 377,
+    "Role unavailable": 346
+  },
+  "reference_status_counts": {
+    "Insufficient peers": 340,
+    "Available": 210,
+    "Provisional": 210,
+    "Unknown position": 170,
+    "Constant distribution": 90
+  },
+  "player_missing_percentiles": {
+    "usage_position_pctile": 346,
+    "efg_position_pctile": 345,
+    "efg_role_pctile": 346,
+    "ast40_position_pctile": 345,
+    "ast40_role_pctile": 346,
+    "reb40_position_pctile": 345,
+    "ftr_position_pctile": 345,
+    "tov_position_pctile": 345,
+    "tov_role_pctile": 346,
+    "assisted_rate_position_pctile": 345,
+    "fingerprint_off_per100_position_pctile": 345,
+    "fingerprint_def_per100_position_pctile": 345,
+    "fingerprint_total_per100_position_pctile": 345,
+    "fingerprint_total_per100_role_pctile": 346
+  },
+  "skill_status_counts": {
+    "Ineligible exposure or identity": 7035,
+    "Available": 6368,
+    "Provisional": 6032,
+    "Constant distribution": 3875,
+    "Source vintage mismatch": 126,
+    "Unknown position": 84
+  },
+  "functional_status_counts": {
+    "Model-based candidate; film review required": 750,
+    "Ineligible or source vintage mismatch": 345,
+    "No qualifying candidate": 25
+  },
+  "identity_review_observations": 6,
+  "provenance": {
+    "2025": {
+      "api_season": 2025,
+      "retrieved_utc": "2026-11-24T01:24:45Z",
+      "sources": {
+        "team_data": {
+          "url": "https://espnanalytics.com/api/team-data?league=wcbb&season=2025",
+          "sha256": "c25b2b149eb709d17d5608acd6031bc5a4cb6a8e6b46e2f426bec7752206a35d",
+          "bytes": 3134931
+        },
+        "fingerprint_data": {
+          "url": "https://espnanalytics.com/api/fingerprint-data?league=wcbb&season=2025",
+          "sha256": "a04efd802df947fb1cf3643dc62d6dd62bb7cd7d85234b0cd78c40ec06ac495c",
+          "bytes": 14497692
+        }
+      },
+      "input_vintage": "Historical re-extraction",
+      "reference_id": "2025_20261124T012445Z_c25b2b149eb7",
+      "player_rows": 4677,
+      "skill_rows": 98217,
+      "fingerprint_coverage": 1.0,
+      "population": "Full ESPN WCBB provider player feed; not independently verified NCAA roster coverage",
+      "file_sha256": {
+        "players.parquet": "1d13aa377aeb1a346f823d9b3036687718c317df07ef6f49aff5ad7d032f7d23",
+        "skills.parquet": "47c197d677909ace6d24f362094fc394f216127d24dd11684dc761ad1256bf7a"
+      },
+      "phase1_rule_sha256": {
+        "player_feature_rules_v1.json": "f0e476d313e43ebcbc4eb6a44a5732a0e50def93149f2ebb1c66368dea1d7719",
+        "skill_taxonomy_v1.csv": "4477033c89b9a93b38a1964f241269c53f4f14d72814d45b7ee274aee16d5084"
+      }
+    },
+    "2026": {
+      "api_season": 2026,
+      "retrieved_utc": "2026-12-12T08:44:52Z",
+      "sources": {
+        "team_data": {
+          "url": "https://espnanalytics.com/api/team-data?league=wcbb&season=2026",
+          "sha256": "9ff7e4e436200f58d8db99794070099d3526a85d2a3b219309f4f2fb5fc8a723",
+          "bytes": 3651281
+        },
+        "fingerprint_data": {
+          "url": "https://espnanalytics.com/api/fingerprint-data?league=wcbb&season=2026",
+          "sha256": "42961fbbdbbb31a58892af1b50688805f230e0178b08d128037f41182460f3d2",
+          "bytes": 17385247
+        }
+      },
+      "input_vintage": "Current ingestion response",
+      "reference_id": "2026_20261212T084452Z_9ff7e4e43620",
+      "player_rows": 5783,
+      "skill_rows": 121443,
+      "fingerprint_coverage": 1.0,
+      "population": "Full ESPN WCBB provider player feed; not independently verified NCAA roster coverage",
+      "phase1_rule_sha256": {
+        "player_feature_rules_v1.json": "f0e476d313e43ebcbc4eb6a44a5732a0e50def93149f2ebb1c66368dea1d7719",
+        "skill_taxonomy_v1.csv": "4477033c89b9a93b38a1964f241269c53f4f14d72814d45b7ee274aee16d5084"
+      },
+      "file_sha256": {
+        "players.parquet": "4416ffab97bcc04df5443a7b5749454f88e3e044fc8b7d34f808e5921015a673",
+        "skills.parquet": "247e3963a3690db969022272d3776d21cf0bbad4c738b4082b5c8e0db9c6c868"
+      }
+    }
+  },
+  "metric_definition_cautions": [
+    "AST_40 and REB_40 retain provider labels; their rate denominators are not independently verified. Compare descriptively only.",
+    "High turnover, assisted rate or usage percentiles are not quality labels.",
+    "Historical reference is a separate extraction; source drift is suppressed, not filled.",
+    "Current benchmarks and model-based function candidates are provisional and require film validation."
+  ],
+  "source_population_quality": {
+    "2025": {
+      "total_players": 4677,
+      "eligible_players": 3142,
+      "identity_review": 93,
+      "unknown_position": 35,
+      "below_or_missing_games": 507,
+      "below_or_missing_minutes": 1317,
+      "below_or_missing_possessions": 1456,
+      "exposure_reconciliation_review": 0,
+      "note": "Exclusion reason counts overlap; valid metric-specific counts are in the reference table."
+    },
+    "2026": {
+      "total_players": 5783,
+      "eligible_players": 2911,
+      "identity_review": 84,
+      "unknown_position": 92,
+      "below_or_missing_games": 1699,
+      "below_or_missing_minutes": 2703,
+      "below_or_missing_possessions": 2823,
+      "exposure_reconciliation_review": 0,
+      "note": "Exclusion reason counts overlap; valid metric-specific counts are in the reference table."
+    }
+  },
+  "function_candidate_breadth": {
+    "eligible_selected_players": 775,
+    "selected_players_with_candidates": 750,
+    "interpretation": "Many parallel skill comparisons produce broad candidate coverage. Tags are descriptive film-review leads, not rarity or statistical significance claims."
+  },
+  "full_population_outputs": {
+    "status": "PASS_WITH_REVIEW",
+    "population": "Full ESPN WCBB provider player feed; not independently verified NCAA roster coverage",
+    "source_run_id": "20261212T084453Z",
+    "seasons": {
+      "2025": {
+        "player_rows": 4677,
+        "skill_rows": 98217,
+        "team_ids": 363,
+        "outside_cohort_players": 4113,
+        "eligible_players": 3142,
+        "source_reference_id": "2025_20261124T012445Z_c25b2b149eb7"
+      },
+      "2026": {
+        "player_rows": 5783,
+        "skill_rows": 121443,
+        "team_ids": 473,
+        "outside_cohort_players": 5227,
+        "eligible_players": 2911,
+        "source_reference_id": "2026_20261212T084452Z_9ff7e4e43620"
+      }
+    },
+    "position_status_counts": {
+      "Ineligible exposure or identity": 4280,
+      "Available": 3142,
+      "Provisional": 2911,
+      "Unknown position": 127
+    },
+    "role_status_counts": {
+      "Role unavailable": 4409,
+      "Available": 3140,
+      "Provisional": 2911
+    },
+    "skill_status_counts": {
+      "Ineligible exposure or identity": 89880,
+      "Available": 50272,
+      "Provisional": 46576,
+      "Constant distribution": 30265,
+      "Unknown position": 2667
+    },
+    "functional_status_counts": {
+      "Model-based candidate; film review required": 4886,
+      "Ineligible or source vintage mismatch": 4407,
+      "No qualifying candidate": 1167
+    },
+    "reference_matches_cohort": true
+  },
+  "source_run_id": "20261212T084453Z",
+  "config_sha256": "93ad75a2609b2cb0ed90e7578f28ebe6e6b39ccfb0dcdef2cdf800650c0b8d6a",
+  "output_sha256": {
+    "peer_benchmark_reference.csv": "d97978eae7512509b2efb65a7a78bb4ac660d3a4fb8a311c9e60e34f0017bf14",
+    "player_skill_peer_features.parquet": "627f3b8c37d36d6ad195c07b7574ea7d843f561ced880c52afe6ff34f0207049",
+    "player_skill_peer_features.csv": "25753169fc331f0deb2ff8d62304a977ffa7083f97ff7e85ea4651fbaf7c8b26",
+    "player_peer_features.parquet": "215c843b2ea48fc06f298f0ba1b4403ae17b25839b540b80c6c9d436301fc2f4",
+    "peer_benchmark_reference.parquet": "e53e953ed32a88d5ba1863fdb4910271d496eb366085464bf0359c7d95398a60",
+    "peer_features.duckdb": "04ec323d691a856b2619b5da3b0466ce37ed1449a77e81fbc2eabe487c192701",
+    "player_peer_features.csv": "2122627d3ca2d729c0c0d54077339ce0dcf38fdbc66d082719b14c3ff4d4dcad",
+    "season=2026/peer_benchmark_reference.csv": "9d2d13602e8e56f3e4a68d0632b07c058aa1b5f3cd046c7a3fabbc93fcf30ded",
+    "season=2026/player_skill_peer_features.parquet": "96e154c8e9046fe07737488b2ac574b659e1028c12b1f0c5736390a6d5fb566f",
+    "season=2026/player_skill_peer_features.csv": "7320768a8351bb4270c7dd2e113d9137416bd6248ddf491f019c0456df0e0901",
+    "season=2026/player_peer_features.parquet": "856eb4a58b831f83369730d36d5527d81cfea5be3f22a5e8551222e74d88c515",
+    "season=2026/peer_benchmark_reference.parquet": "12cce7a650e4f370ef5434be4bc0aea5373123180d2a69a8582ec8f76daa29a3",
+    "season=2026/player_peer_features.csv": "c64b76f24e730e88eb79a5bf1055ae6c1f9bf07716f3e450a0f70d15ead4f3b5",
+    "full_population/season=2026/player_skill_peer_features.parquet": "2e7ee9da97e7fff98534c88bd87907ebb6dc9de857fd94397e0eaf1218d9d6c2",
+    "full_population/season=2026/player_peer_features.parquet": "efa7b4d03ce05e3946ada7899bcc7bb12487cc0e65469c2d8637fb8022c38ba8",
+    "full_population/season=2025/player_skill_peer_features.parquet": "3b29e14a343efc83dfdea7bf3bebbf47d5989ecf43c34690caf9f0bcb0f84ef1",
+    "full_population/season=2025/player_peer_features.parquet": "fa607fce484553a7f6dc326fc3627572d0a8128626eb452b12de6750d570eaf6",
+    "season=2025/peer_benchmark_reference.csv": "3077af10445feedaa39c1ed49f3d8d712062963e5dcb9293c7ccb3d7673ab5d2",
+    "season=2025/player_skill_peer_features.parquet": "3580a55a9ca6faac3a9d130c332e15a71622fc1072125084af2d9c27e4324c9a",
+    "season=2025/player_skill_peer_features.csv": "b12445fafbb6866c61339f3036f74c1805da60bf4405a5a62a1462aa978f60f7",
+    "season=2025/player_peer_features.parquet": "497407fa0c226088fbe2f3e54af808e4b55596157c42bf451f209e9c2539792e",
+    "season=2025/peer_benchmark_reference.parquet": "f36d657f01b612c8de3091077d01fca756c14c9dd6dc63028bd41cfdd7bcf363",
+    "season=2025/player_peer_features.csv": "1ef1bde22109978fd92e286ee3aaa7b994d7ddc8174ed24478b054371f86ab73"
+  }
+}
