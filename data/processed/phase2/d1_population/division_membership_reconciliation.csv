@@ -766,7 +766,7 @@ api_season,team_id,provider_player_rows,provider_team_name,membership_team_name,
 2026,2658,13,Tex. A&M-Kingsville,,,,,,,,,False,,Outside reviewed D1 membership; division unresolved
 2026,2670,10,VCU,VCU Rams,Atlantic 10 Conference,SDV season-specific exact ESPN ID,D1-competing; championship eligibility not assessed,wbb_team_crosswalk_2027.csv,,Supplied SDV crosswalk; no NCAA ID field,D1,True,Other D1,Matched D1 membership
 2026,2674,14,Valparaiso,Valparaiso Beacons,Missouri Valley Conference,SDV season-specific exact ESPN ID,D1-competing; championship eligibility not assessed,wbb_team_crosswalk_2027.csv,,Supplied SDV crosswalk; no NCAA ID field,D1,True,Other D1,Matched D1 membership
-2026,2676,9,Virginia Union,,,,,,,,,False,,Outside reviewed D1 membership; division unresolved
+2026,2676,11,Virginia Union,,,,,,,,,False,,Outside reviewed D1 membership; division unresolved
 2026,2681,12,Wagner,Wagner Seahawks,Northeast Conference,SDV season-specific exact ESPN ID,D1-competing; championship eligibility not assessed,wbb_team_crosswalk_2027.csv,,Supplied SDV crosswalk; no NCAA ID field,D1,True,Other D1,Matched D1 membership
 2026,2692,12,Weber St.,Weber State Wildcats,Big Sky Conference,SDV season-specific exact ESPN ID,D1-competing; championship eligibility not assessed,wbb_team_crosswalk_2027.csv,,Supplied SDV crosswalk; no NCAA ID field,D1,True,Other D1,Matched D1 membership
 2026,2695,6,West Ala.,,,,,,,,,False,,Outside reviewed D1 membership; division unresolved
@@ -812,7 +812,7 @@ api_season,team_id,provider_player_rows,provider_team_name,membership_team_name,
 2026,2908,13,USC Upstate,South Carolina Upstate Spartans,Big South Conference,SDV season-specific exact ESPN ID,D1-competing; championship eligibility not assessed,wbb_team_crosswalk_2027.csv,,Supplied SDV crosswalk; no NCAA ID field,D1,True,Other D1,Matched D1 membership
 2026,2916,15,UIW,Incarnate Word Cardinals,Southland Conference,SDV season-specific exact ESPN ID,D1-competing; championship eligibility not assessed,wbb_team_crosswalk_2027.csv,,Supplied SDV crosswalk; no NCAA ID field,D1,True,Other D1,Matched D1 membership
 2026,2917,15,LeMoyne-Owen,,,,,,,,,False,,Outside reviewed D1 membership; division unresolved
-2026,2930,10,Willamette,,,,,,,,,False,,Outside reviewed D1 membership; division unresolved
+2026,2930,11,Willamette,,,,,,,,,False,,Outside reviewed D1 membership; division unresolved
 2026,2934,14,CSU Bakersfield,Cal State Bakersfield Roadrunners,Big West Conference,SDV season-specific exact ESPN ID,D1-competing; championship eligibility not assessed,wbb_team_crosswalk_2027.csv,,Supplied SDV crosswalk; no NCAA ID field,D1,True,Other D1,Matched D1 membership
 2026,2943,16,New England Col.,,,,,,,,,False,,Outside reviewed D1 membership; division unresolved
 2026,3078,13,Jessup ,,,,,,,,,False,,Outside reviewed D1 membership; division unresolved
