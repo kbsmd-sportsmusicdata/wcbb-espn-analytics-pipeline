@@ -47,6 +47,6 @@ data/processed/phase2/season=2026/player_skill_peer_features.parquet,44,skill_de
 data/processed/phase2/season=2026/player_skill_peer_features.parquet,45,skill_total_per100_position_pctile,DOUBLE,float64,11739,6512,5227,44.526791,55.473209,
 data/processed/phase2/season=2026/player_skill_peer_features.parquet,46,skill_total_per100_position_n,BIGINT,int64,11739,11739,0,0.0,100.0,
 data/processed/phase2/season=2026/player_skill_peer_features.parquet,47,skill_total_per100_position_status,VARCHAR,object,11739,11739,0,0.0,100.0,0.0
-data/processed/phase2/season=2026/player_skill_peer_features.parquet,48,functional_strength_tag,VARCHAR,object,11739,1695,10044,85.560951,14.439049,0.0
+data/processed/phase2/season=2026/player_skill_peer_features.parquet,48,functional_strength_tag,VARCHAR,object,11739,1703,10036,85.492802,14.507198,0.0
 data/processed/phase2/season=2026/player_skill_peer_features.parquet,49,functional_strength_status,VARCHAR,object,11739,11739,0,0.0,100.0,0.0
 data/processed/phase2/season=2026/player_skill_peer_features.parquet,50,skill_statistical_distinction,VARCHAR,object,11739,11739,0,0.0,100.0,0.0

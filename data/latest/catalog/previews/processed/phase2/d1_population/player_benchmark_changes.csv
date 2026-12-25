@@ -2,20 +2,20 @@ api_season,player_id,team_id,fingerprint_total_per100_position_pctile_d1,functio
 2025,4433051,2502,33.86243386243386,"[""Transition""]",33.86243386243386,"[""Transition""]",0.0,False
 2025,5106158,158,76.71957671957672,"[""Creation / playmaking"", ""Defensive activity"", ""Finishing"", ""Rebounding / second chance"", ""Transition""]",76.71957671957672,"[""Creation / playmaking"", ""Defensive activity"", ""Finishing"", ""Rebounding / second chance"", ""Transition""]",0.0,False
 2025,5109364,2460,91.32275132275132,"[""Defensive activity"", ""Finishing"", ""Rebounding / second chance""]",91.32275132275132,"[""Defensive activity"", ""Finishing"", ""Rebounding / second chance""]",0.0,False
-2025,5175716,77,,[],,[],,False
+2025,5175717,333,83.69036027263876,"[""Finishing"", ""Shooting / spacing""]",83.69036027263876,"[""Finishing"", ""Shooting / spacing""]",0.0,False
 2025,5178430,88,66.03174603174604,"[""Rebounding / second chance"", ""Shooting / spacing"", ""Transition""]",66.03174603174604,"[""Rebounding / second chance"", ""Shooting / spacing"", ""Transition""]",0.0,False
-2025,5240254,2752,,[],,[],,False
-2025,5242212,2649,64.76190476190476,"[""Creation / playmaking"", ""Finishing"", ""Transition""]",64.76190476190476,"[""Creation / playmaking"", ""Finishing"", ""Transition""]",0.0,False
-2025,5311953,2275,,[],,[],,False
-2025,5314600,2172,46.397273612463486,"[""Creation / playmaking"", ""Defensive activity"", ""Finishing"", ""Rebounding / second chance""]",46.397273612463486,"[""Creation / playmaking"", ""Defensive activity"", ""Finishing"", ""Rebounding / second chance""]",0.0,False
-2025,5315567,2453,,[],,[],,False
-2026,5110060,66,85.50168026884302,[],85.50863723608445,[],-0.006956967241436018,False
-2026,5177748,2097,11.702127659574469,[],11.79596174282678,[],-0.09383408325231102,False
-2026,5239666,264,99.56793086893903,"[""Finishing"", ""Rebounding / second chance"", ""Shooting / spacing"", ""Transition""]",99.56813819577735,"[""Finishing"", ""Rebounding / second chance"", ""Shooting / spacing"", ""Transition""]",-0.00020732683832136445,False
-2026,5242152,9,89.04255319148936,"[""Defensive activity"", ""Finishing"", ""Rebounding / second chance"", ""Transition""]",89.05419766206164,"[""Defensive activity"", ""Finishing"", ""Rebounding / second chance"", ""Transition""]",-0.011644470572278465,False
-2026,5312307,41,,[],,[],,False
-2026,5314945,248,52.8564570331253,[],52.87907869481766,[],-0.022621661692355133,False
-2026,5319404,2681,0.10638297872340426,[],0.21253985122210414,[],-0.10615687249869989,False
-2026,5458182,3084,64.76236197791647,"[""Defensive activity"", ""Rebounding / second chance""]",64.77927063339732,"[""Defensive activity"", ""Rebounding / second chance""]",-0.0169086554808473,False
-2026,5461516,94,3.404255319148936,[],3.5069075451647183,[],-0.10265222601578206,False
+2025,5240255,2815,,[],,[],,False
+2025,5242214,2649,,[],,[],,False
+2025,5311957,228,,[],,[],,False
+2025,5314601,2172,,[],,[],,False
+2025,5315568,2453,1.9474196689386563,[],1.9474196689386563,[],0.0,False
+2026,5110441,2572,85.39971278123504,"[""Finishing"", ""Transition""]",85.4066985645933,"[""Finishing"", ""Transition""]",-0.006985783358260278,False
+2026,5177751,221,58.831977022498805,"[""Creation / playmaking"", ""Rebounding / second chance"", ""Transition""]",58.85167464114833,"[""Creation / playmaking"", ""Rebounding / second chance"", ""Transition""]",-0.019697618649523463,False
+2026,5239667,30,,[],,[],,False
+2026,5242153,2117,,[],,[],,False
+2026,5312308,41,,[],,[],,False
+2026,5314948,282,34.883720930232556,"[""Shooting / spacing"", ""Transition""]",34.95248152059134,"[""Shooting / spacing"", ""Transition""]",-0.06876059035878512,False
+2026,5319404,2681,0.10570824524312897,[],0.21119324181626187,[],-0.1054849965731329,False
+2026,5458182,3084,65.00718046912398,"[""Defensive activity"", ""Rebounding / second chance""]",65.02392344497608,"[""Defensive activity"", ""Rebounding / second chance""]",-0.01674297585209672,False
+2026,5461516,94,3.488372093023256,[],3.5902851108764517,[],-0.10191301785319595,False
 2026,5475422,2504,,[],,[],,False
